@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestione Condominio</title>
+  <meta name="description" content="App desktop per Windows per gestire le spese condominiali: registro, consuntivo, spese generali e condòmini.">
+  <link rel="icon" href="logo.png">
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; font: 17px/1.6 "Segoe UI", system-ui, sans-serif; background: #0b0b0d; color: #e9e9ec; }
+    main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+    header { display: flex; align-items: center; gap: 18px; }
+    header img { width: 72px; height: 72px; }
+    h1 { margin: 0; font-size: 34px; }
+    h2 { margin-top: 40px; font-size: 22px; color: #ff6b1a; }
+    p.lead { color: #b9b9c0; font-size: 19px; }
+    a { color: #ff8a47; }
+    ul { padding-left: 22px; }
+    footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid #2a2a30; color: #8a8a92; font-size: 15px; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="logo.png" alt="">
+    <h1>Gestione Condominio</h1>
+  </header>
+  <p class="lead">App desktop per Windows per gestire le spese di un piccolo condominio, ad uso personale dell'amministratore.</p>
+
+  <h2>Cosa fa</h2>
+  <ul>
+    <li><strong>Registro contabilità</strong>: entrate, uscite e cassa progressiva.</li>
+    <li><strong>Consuntivo</strong>: quote di ogni condòmino per voce di spesa, rate versate e saldo.</li>
+    <li><strong>Spese generali</strong> e <strong>condòmini</strong>, con estratto conto e stampa.</li>
+    <li>Salvataggio dei dati sul PC e, se l'utente lo sceglie, nel <strong>proprio Google Drive</strong>.</li>
+  </ul>
+
+  <h2>Google Drive</h2>
+  <p>Il collegamento a Google Drive è facoltativo. L'app usa solo il permesso
+    <code>drive.file</code>: può leggere e modificare <strong>soltanto il file che crea lei</strong>
+    («Gestione Condominio - dati.json»), non il resto del Drive.
+    I dettagli sono nell'<a href="privacy.html">informativa sulla privacy</a>.</p>
+
+  <footer>
+    <a href="privacy.html">Informativa sulla privacy</a>
+  </footer>
+</main>
+</body>
+</html>
